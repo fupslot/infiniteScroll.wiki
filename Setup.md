@@ -1,0 +1,5 @@
+## Setup
+
+```bash
+bower install ....
+```
