@@ -1,5 +1,3 @@
-Welcome to the infiniteScroll wiki!
-
 ## Getting started
 
 ```js
